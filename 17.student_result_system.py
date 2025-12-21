@@ -34,8 +34,12 @@ def sort_by_marks():
 
 
 def count_fail():
-    fails = sum(1 for s in students if s[2] < 40)
-    print("Number of failed students:", fails, "\n")
+    count=0
+    for s in students:
+        if s[2]<40:
+            count+=1
+        print("number of failed students=",count)    
+
 
 
 def top_5():

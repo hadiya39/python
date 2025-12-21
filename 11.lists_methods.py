@@ -39,7 +39,7 @@ copied= list.copy()
 print("copied list:",copied)
 
 #len()
-print("length of list:",list.len())
+print("length of list:",len(list))
 
 # min(), max(), sum()
 print("Minimum:", min(list))

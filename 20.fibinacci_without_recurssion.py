@@ -1,14 +1,10 @@
 # fibonacci series without recursion
 
-n = int(input("Enter how many terms: "))
 
-a = 0
-b = 1
+n=int(input("enter number of terms in fibonacci series:"))
+a=0
+b=1
 
-print(a, b, end=" ")
-
-for i in range(2, n):
-    c = a + b
-    print(c, end=" ")
-    a = b
-    b = c
+for i in range(n):
+    print(a,end=" ")
+    a,b = b,a+b
